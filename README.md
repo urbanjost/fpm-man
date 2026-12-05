@@ -1,5 +1,3 @@
-"fpm man --help".
-
 This is the abridged version of the M_intrinsics repository for those just
 interested in getting the fpm-man(1) program running to allow for displaying 
 information on Fortran intrinsics.
@@ -21,17 +19,24 @@ head='<yellow><bo>',head_='</bo>',\
 fixed='<white>',\
 output='<yellow><bo>',output_='</bo>'"
 ```
+otherwise to run in color interactively with paging every 24 lines you need to enter something like
+```bash
+fpm man --color --lines=24 size
+```
 ## Installation for fpm users
 ```bash
 git clone https://github.com/fpm-man
 fpm install
 # assuming the default installation directory is in your search path
 fpm man size
-# interactive session
-fpm man
+```
+#### interactive session
+
+Assuming LINES and FMAN_COLOR environment variables are set
+
 ```text
-fpm docs
-: step through fpm docs one topic at a time
+fpm man
+: step through topics one at a time
 n
 n
 n
@@ -54,3 +59,12 @@ h
 : quit fpm-man
 q
 ```
+The command
+```bash
+fpm man --help
+```
+displays the options available. Once interactive mode is started
+an "h" entered at the prompt describes the commands available 
+for navigating the documention including extracting the demo 
+programs of each intrinsic, searching for keywords, and saving
+descriptions to a file.
