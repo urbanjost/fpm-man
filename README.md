@@ -6,7 +6,7 @@ If you want man-pages and HTML descriptions see the full project at
  + [M_intrinsics](https://github.com/urbanjost/M_intrinsics)
 
 A single-file version of the CLI program fpm-man(1) is in
-[bootstrap/fman.f90](https://raw.githubusercontent.com/lockstockandbarrel/mars/refs/heads/main/bootstrap/fpm-man.F90)
+[bootstrap/fpm-man.F90](https://raw.githubusercontent.com/lockstockandbarrel/mars/refs/heads/main/bootstrap/fpm-man.F90)
 
 To ensure color and the interactive mode are used by default bash(1)
 users must set custom colors and export the LINES variable. An example would be
