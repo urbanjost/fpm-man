@@ -3,7 +3,7 @@ interested in getting the fpm-man(1) program running to allow for displaying
 information on Fortran intrinsics.
 
 If you want man-pages and HTML descriptions see the full project at
- + [M_intrinsics](https://urbanjost.github/urbanjost/M_intrinsics)
+ + [M_intrinsics](https://github.com/urbanjost/M_intrinsics)
 
 A single-file version of the CLI program fpm-man(1) is in
 [bootstrap/fman.f90](https://github.com/lockstockandbarrel/mars/bootstrap)
