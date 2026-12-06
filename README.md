@@ -2,10 +2,9 @@ This is the abridged version of the M_intrinsics repository for those just
 interested in getting the fpm-man(1) program running to allow for displaying 
 information on Fortran intrinsics.
 
-If you want man-pages and HTML descriptions see the full project at
- + [M_intrinsics](https://github.com/urbanjost/M_intrinsics)
-
-A single-file version of the CLI program fpm-man(1) is in
++ If you want man-pages and HTML descriptions see the full project at
+[M_intrinsics](https://github.com/urbanjost/M_intrinsics)
++ A single-file version of the CLI program fpm-man(1) is in
 [bootstrap/fpm-man.F90](https://raw.githubusercontent.com/lockstockandbarrel/mars/refs/heads/main/bootstrap/fpm-man.F90)
 
 To ensure color and the interactive mode are used by default bash(1)
