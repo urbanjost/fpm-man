@@ -1,0 +1,849 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="704.0" height="5652.0">
+ <rect width="100%" height="100%" rx="6" fill="#000000"/>
+ <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+    <rect x="16.0" y="16.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="32.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:CONSTRUCTION]</tspan><tspan fill="#AA5500">                                                            </tspan></text>
+    <rect x="16.0" y="36.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="52.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MERGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Merge variables                                                 </tspan></text>
+    <rect x="16.0" y="56.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="72.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     PACK</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Pack an array into an array of rank one                          </tspan></text>
+    <rect x="16.0" y="76.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="92.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SPREAD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Add a dimension and replicate data                             </tspan></text>
+    <rect x="16.0" y="96.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="112.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     UNPACK</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Scatter the elements of a vector into an array using a         </tspan></text>
+    <rect x="16.0" y="116.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="132.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     mask                                                                       </tspan></text>
+    <rect x="16.0" y="136.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="152.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:INQUIRY]</tspan><tspan fill="#AA5500">                                                                 </tspan></text>
+    <rect x="16.0" y="156.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="172.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ALLOCATED</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Allocation status of an allocatable entity                  </tspan></text>
+    <rect x="16.0" y="176.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="192.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IS_CONTIGUOUS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Test if object is contiguous                            </tspan></text>
+    <rect x="16.0" y="196.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="212.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LBOUND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Lower dimension bounds of an array                             </tspan></text>
+    <rect x="16.0" y="216.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="232.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RANK</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Rank of a data object                                            </tspan></text>
+    <rect x="16.0" y="236.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="252.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SHAPE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determine the shape of an array or scalar                       </tspan></text>
+    <rect x="16.0" y="256.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="272.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     UBOUND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Upper dimension bounds of an array                             </tspan></text>
+    <rect x="16.0" y="276.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="292.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SIZE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determine the size of an array or extent of one dimension        </tspan></text>
+    <rect x="16.0" y="296.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="312.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:LOCATION]</tspan><tspan fill="#AA5500">                                                                </tspan></text>
+    <rect x="16.0" y="316.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="332.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MAXLOC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Location of the maximum value within an array                  </tspan></text>
+    <rect x="16.0" y="336.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="352.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MINLOC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Location of the minimum value within an array                  </tspan></text>
+    <rect x="16.0" y="356.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="372.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     FINDLOC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Location of first element of ARRAY identified by MASK         </tspan></text>
+    <rect x="16.0" y="376.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="392.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     along dimension DIM matching a target value                                </tspan></text>
+    <rect x="16.0" y="396.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="412.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:MANIPULATION]</tspan><tspan fill="#AA5500">                                                            </tspan></text>
+    <rect x="16.0" y="416.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="432.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TRANSPOSE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Transpose an array of rank two                              </tspan></text>
+    <rect x="16.0" y="436.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="452.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:REDUCTION]</tspan><tspan fill="#AA5500">                                                               </tspan></text>
+    <rect x="16.0" y="456.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="472.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ALL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determines if all the values are true                             </tspan></text>
+    <rect x="16.0" y="476.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="492.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COUNT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Count true values in an array                                   </tspan></text>
+    <rect x="16.0" y="496.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="512.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     PARITY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Array reduction by .NEQV. operation                            </tspan></text>
+    <rect x="16.0" y="516.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="532.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     PRODUCT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Product of array elements                                     </tspan></text>
+    <rect x="16.0" y="536.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="552.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ANY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determines if any of the values in the logical array are          </tspan></text>
+    <rect x="16.0" y="556.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="572.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     .true.                                                                     </tspan></text>
+    <rect x="16.0" y="576.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="592.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MAXVAL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determines the maximum value in an array or row                </tspan></text>
+    <rect x="16.0" y="596.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="612.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MINVAL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Minimum value of all the elements of ARRAY along dimension     </tspan></text>
+    <rect x="16.0" y="616.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="632.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     DIM corresponding to true elements of MASK.                                </tspan></text>
+    <rect x="16.0" y="636.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="652.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SUM</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Sum all elements of an array, optionally along a dimension or     </tspan></text>
+    <rect x="16.0" y="656.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="672.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     with a mask                                                                </tspan></text>
+    <rect x="16.0" y="676.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="692.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:RESHAPE]</tspan><tspan fill="#AA5500">                                                                 </tspan></text>
+    <rect x="16.0" y="696.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="712.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RESHAPE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Function to reshape an array                                  </tspan></text>
+    <rect x="16.0" y="716.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="732.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ARRAY:TRANSFORMATIONAL]</tspan><tspan fill="#AA5500">                                                        </tspan></text>
+    <rect x="16.0" y="736.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="752.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CSHIFT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular shift elements of an array                            </tspan></text>
+    <rect x="16.0" y="756.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="772.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DOT_PRODUCT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Dot product of two vectors                                </tspan></text>
+    <rect x="16.0" y="776.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="792.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EOSHIFT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - End-off shift of elements of an array                         </tspan></text>
+    <rect x="16.0" y="796.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="812.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     REDUCE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - General reduction of an array                                  </tspan></text>
+    <rect x="16.0" y="816.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="832.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MATMUL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Numeric or logical matrix multiplication                       </tspan></text>
+    <rect x="16.0" y="836.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="852.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ATOMIC:BIT MANIPULATION]</tspan><tspan fill="#AA5500">                                                       </tspan></text>
+    <rect x="16.0" y="856.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="872.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_AND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomic bitwise AND operation                               </tspan></text>
+    <rect x="16.0" y="876.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="892.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_FETCH_AND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomic bitwise AND operation with prior fetch        </tspan></text>
+    <rect x="16.0" y="896.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="912.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_FETCH_OR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically fetch and perform a bitwise OR             </tspan></text>
+    <rect x="16.0" y="916.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="932.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     operation                                                                  </tspan></text>
+    <rect x="16.0" y="936.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="952.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_FETCH_XOR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically fetch and perform a bitwise XOR           </tspan></text>
+    <rect x="16.0" y="956.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="972.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     operation                                                                  </tspan></text>
+    <rect x="16.0" y="976.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="992.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_OR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically perform a bitwise OR operation                   </tspan></text>
+    <rect x="16.0" y="996.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1012.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_XOR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically perform a bitwise XOR operation                 </tspan></text>
+    <rect x="16.0" y="1016.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1032.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ATOMIC]</tspan><tspan fill="#AA5500">                                                                        </tspan></text>
+    <rect x="16.0" y="1036.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1052.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_ADD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomic ADD operation                                       </tspan></text>
+    <rect x="16.0" y="1056.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1072.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_CAS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically compare and swap a set of values                </tspan></text>
+    <rect x="16.0" y="1076.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1092.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_DEFINE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically define the value of a variable               </tspan></text>
+    <rect x="16.0" y="1096.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1112.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_FETCH_ADD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomic fetch and add operation                       </tspan></text>
+    <rect x="16.0" y="1116.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1132.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATOMIC_REF</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Atomically retrieve the value in a variable                </tspan></text>
+    <rect x="16.0" y="1136.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1152.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:COMPARE]</tspan><tspan fill="#AA5500">                                                                   </tspan></text>
+    <rect x="16.0" y="1156.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1172.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise greater than or equal to                                  </tspan></text>
+    <rect x="16.0" y="1176.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1192.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BGT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise greater than                                              </tspan></text>
+    <rect x="16.0" y="1196.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1212.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BLE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise less than or equal to                                     </tspan></text>
+    <rect x="16.0" y="1216.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1232.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BLT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise less than                                                 </tspan></text>
+    <rect x="16.0" y="1236.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1252.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:COPY]</tspan><tspan fill="#AA5500">                                                                      </tspan></text>
+    <rect x="16.0" y="1256.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1272.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DSHIFTL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Combined left shift of the bits of two integers               </tspan></text>
+    <rect x="16.0" y="1276.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1292.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DSHIFTR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Combined right shift of the bits of two integers              </tspan></text>
+    <rect x="16.0" y="1296.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1312.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IBITS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Extraction of a subset of bits                                  </tspan></text>
+    <rect x="16.0" y="1316.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1332.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MERGE_BITS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Merge bits using a mask                                    </tspan></text>
+    <rect x="16.0" y="1336.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1352.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MVBITS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Reproduce bit patterns found in one integer in another         </tspan></text>
+    <rect x="16.0" y="1356.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1372.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:COUNT]</tspan><tspan fill="#AA5500">                                                                     </tspan></text>
+    <rect x="16.0" y="1376.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1392.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LEADZ</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Number of leading zero bits of an integer                       </tspan></text>
+    <rect x="16.0" y="1396.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1412.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     POPCNT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Number of bits set                                             </tspan></text>
+    <rect x="16.0" y="1416.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1432.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     POPPAR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Parity of the number of bits set                               </tspan></text>
+    <rect x="16.0" y="1436.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1452.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TRAILZ</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Number of trailing zero bits of an integer                     </tspan></text>
+    <rect x="16.0" y="1456.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1472.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:INQUIRY]</tspan><tspan fill="#AA5500">                                                                   </tspan></text>
+    <rect x="16.0" y="1476.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1492.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BIT_SIZE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bit size inquiry function                                    </tspan></text>
+    <rect x="16.0" y="1496.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1512.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BTEST</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Tests a bit of an integer value.                                </tspan></text>
+    <rect x="16.0" y="1516.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1532.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     STORAGE_SIZE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Storage size in bits                                     </tspan></text>
+    <rect x="16.0" y="1536.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1552.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:LOGICAL]</tspan><tspan fill="#AA5500">                                                                   </tspan></text>
+    <rect x="16.0" y="1556.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1572.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IALL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise and of array elements                                    </tspan></text>
+    <rect x="16.0" y="1576.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1592.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IAND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise logical AND                                              </tspan></text>
+    <rect x="16.0" y="1596.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1612.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IANY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise OR of array elements                                     </tspan></text>
+    <rect x="16.0" y="1616.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1632.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IEOR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise exclusive OR                                             </tspan></text>
+    <rect x="16.0" y="1636.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1652.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IOR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise logical inclusive OR                                      </tspan></text>
+    <rect x="16.0" y="1656.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1672.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IPARITY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bitwise exclusive OR of array elements                        </tspan></text>
+    <rect x="16.0" y="1676.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1692.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NOT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Logical negation; flips all bits in an integer                    </tspan></text>
+    <rect x="16.0" y="1696.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1712.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:SET]</tspan><tspan fill="#AA5500">                                                                       </tspan></text>
+    <rect x="16.0" y="1716.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1732.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IBCLR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Clear a bit                                                     </tspan></text>
+    <rect x="16.0" y="1736.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1752.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IBSET</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Set a bit to one in an integer value                            </tspan></text>
+    <rect x="16.0" y="1756.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1772.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MASKL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Generates a left justified mask                                 </tspan></text>
+    <rect x="16.0" y="1776.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1792.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MASKR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Generates a right-justified mask                                </tspan></text>
+    <rect x="16.0" y="1796.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1812.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[BIT:SHIFT]</tspan><tspan fill="#AA5500">                                                                     </tspan></text>
+    <rect x="16.0" y="1816.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1832.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ISHFT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Logical shift of bits in an integer                             </tspan></text>
+    <rect x="16.0" y="1836.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1852.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SHIFTA</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Right shift with fill                                          </tspan></text>
+    <rect x="16.0" y="1856.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1872.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SHIFTL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Shift bits left                                                </tspan></text>
+    <rect x="16.0" y="1876.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1892.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SHIFTR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Shift bits right                                               </tspan></text>
+    <rect x="16.0" y="1896.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1912.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ISHFTC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Shift rightmost bits circularly, AKA. a logical shift          </tspan></text>
+    <rect x="16.0" y="1916.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1932.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:COMPARE]</tspan><tspan fill="#AA5500">                                                             </tspan></text>
+    <rect x="16.0" y="1936.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1952.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - ASCII Lexical greater than or equal                               </tspan></text>
+    <rect x="16.0" y="1956.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1972.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LGT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - ASCII Lexical greater than                                        </tspan></text>
+    <rect x="16.0" y="1976.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="1992.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LLE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - ASCII Lexical less than or equal                                  </tspan></text>
+    <rect x="16.0" y="1996.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2012.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LLT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - ASCII Lexical less than                                           </tspan></text>
+    <rect x="16.0" y="2016.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2032.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:CONVERSION]</tspan><tspan fill="#AA5500">                                                          </tspan></text>
+    <rect x="16.0" y="2036.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2052.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CHAR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Generate a character from a code value                           </tspan></text>
+    <rect x="16.0" y="2056.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2072.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IACHAR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Return integer ASCII code of a character                       </tspan></text>
+    <rect x="16.0" y="2076.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2092.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ACHAR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Returns a character in a specified position in the ASCII        </tspan></text>
+    <rect x="16.0" y="2096.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2112.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     collating sequence                                                         </tspan></text>
+    <rect x="16.0" y="2116.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2132.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ICHAR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Character-to-integer code conversion function                   </tspan></text>
+    <rect x="16.0" y="2136.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2152.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:INQUIRY]</tspan><tspan fill="#AA5500">                                                             </tspan></text>
+    <rect x="16.0" y="2156.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2172.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LEN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Length of a character entity                                      </tspan></text>
+    <rect x="16.0" y="2176.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2192.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LEN_TRIM</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Character length without trailing blank characters           </tspan></text>
+    <rect x="16.0" y="2196.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2212.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:PAD]</tspan><tspan fill="#AA5500">                                                                 </tspan></text>
+    <rect x="16.0" y="2216.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2232.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     REPEAT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Repeated string concatenation                                  </tspan></text>
+    <rect x="16.0" y="2236.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2252.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:PARSE]</tspan><tspan fill="#AA5500">                                                               </tspan></text>
+    <rect x="16.0" y="2256.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2272.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SPLIT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Parse a string into tokens, one at a time                       </tspan></text>
+    <rect x="16.0" y="2276.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2292.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TOKENIZE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Parse a string into tokens                                   </tspan></text>
+    <rect x="16.0" y="2296.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2312.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:SEARCH]</tspan><tspan fill="#AA5500">                                                              </tspan></text>
+    <rect x="16.0" y="2316.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2332.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     INDEX</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Position of a substring within a string                         </tspan></text>
+    <rect x="16.0" y="2336.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2352.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SCAN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Scan a string for the presence of a set of characters            </tspan></text>
+    <rect x="16.0" y="2356.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2372.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     VERIFY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Position of a character in a string of characters that         </tspan></text>
+    <rect x="16.0" y="2376.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2392.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     does not appear in a given set of characters                               </tspan></text>
+    <rect x="16.0" y="2396.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2412.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[CHARACTER:WHITESPACE]</tspan><tspan fill="#AA5500">                                                          </tspan></text>
+    <rect x="16.0" y="2416.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2432.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ADJUSTL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Left-justify a string                                         </tspan></text>
+    <rect x="16.0" y="2436.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2452.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ADJUSTR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Right-justify a string                                        </tspan></text>
+    <rect x="16.0" y="2456.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2472.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NEW_LINE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Newline character                                            </tspan></text>
+    <rect x="16.0" y="2476.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2492.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TRIM</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Remove trailing blank characters from a string                   </tspan></text>
+    <rect x="16.0" y="2496.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2512.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[COLLECTIVE]</tspan><tspan fill="#AA5500">                                                                    </tspan></text>
+    <rect x="16.0" y="2516.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2532.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_LBOUND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Lower codimension bounds of an array                        </tspan></text>
+    <rect x="16.0" y="2536.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2552.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_MAX</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Maximal value on the current set of images                     </tspan></text>
+    <rect x="16.0" y="2556.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2572.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_MIN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Minimal value on the current set of images                     </tspan></text>
+    <rect x="16.0" y="2576.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2592.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_REDUCE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Reduction of values on the current set of images            </tspan></text>
+    <rect x="16.0" y="2596.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2612.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_SUM</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Sum of values on the current set of images                     </tspan></text>
+    <rect x="16.0" y="2616.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2632.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_UBOUND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Upper codimension bounds of an array                        </tspan></text>
+    <rect x="16.0" y="2636.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2652.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EVENT_QUERY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Query whether a coarray event has occurred                </tspan></text>
+    <rect x="16.0" y="2656.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2672.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IMAGE_INDEX</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Cosubscript to image index conversion                     </tspan></text>
+    <rect x="16.0" y="2676.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2692.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LCOBOUND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Lower codimension bounds of an array                         </tspan></text>
+    <rect x="16.0" y="2696.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2712.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NUM_IMAGES</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Number of images                                           </tspan></text>
+    <rect x="16.0" y="2716.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2732.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     THIS_IMAGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Cosubscript index of this image                            </tspan></text>
+    <rect x="16.0" y="2736.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2752.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     UCOBOUND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Upper codimension bounds of an array                         </tspan></text>
+    <rect x="16.0" y="2756.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2772.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CO_BROADCAST</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Copy a value to all images the current set of images     </tspan></text>
+    <rect x="16.0" y="2776.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2792.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[COMPILER:INQUIRY]</tspan><tspan fill="#AA5500">                                                              </tspan></text>
+    <rect x="16.0" y="2796.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2812.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COMPILER_OPTIONS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Options passed to the compiler                       </tspan></text>
+    <rect x="16.0" y="2816.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2832.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COMPILER_VERSION</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Compiler version string                              </tspan></text>
+    <rect x="16.0" y="2836.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2852.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ENUMERATION]</tspan><tspan fill="#AA5500">                                                                   </tspan></text>
+    <rect x="16.0" y="2856.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2872.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NEXT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Next enumeration value                                           </tspan></text>
+    <rect x="16.0" y="2876.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2892.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     PREVIOUS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Previous enumeration value                                   </tspan></text>
+    <rect x="16.0" y="2896.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2912.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[ISO_C_BINDING]</tspan><tspan fill="#AA5500">                                                                 </tspan></text>
+    <rect x="16.0" y="2916.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2932.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     C_ASSOCIATED</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Status of a C pointer                                    </tspan></text>
+    <rect x="16.0" y="2936.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2952.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     C_F_POINTER</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Convert C into Fortran pointer                            </tspan></text>
+    <rect x="16.0" y="2956.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2972.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     C_FUNLOC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Obtain the C address of a procedure                          </tspan></text>
+    <rect x="16.0" y="2976.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="2992.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     C_LOC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Obtain the C address of an object                               </tspan></text>
+    <rect x="16.0" y="2996.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3012.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     C_SIZEOF</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Size in bytes of an expression                               </tspan></text>
+    <rect x="16.0" y="3016.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3032.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     C_F_PROCPOINTER</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Convert C into Fortran procedure pointer              </tspan></text>
+    <rect x="16.0" y="3036.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3052.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[KIND:INQUIRY]</tspan><tspan fill="#AA5500">                                                                  </tspan></text>
+    <rect x="16.0" y="3056.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3072.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     KIND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Query kind of an entity                                          </tspan></text>
+    <rect x="16.0" y="3076.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3092.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[KIND]</tspan><tspan fill="#AA5500">                                                                          </tspan></text>
+    <rect x="16.0" y="3096.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3112.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SELECTED_CHAR_KIND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Select character kind such as &quot;Unicode&quot;            </tspan></text>
+    <rect x="16.0" y="3116.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3132.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SELECTED_INT_KIND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Choose integer kind                                 </tspan></text>
+    <rect x="16.0" y="3136.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3152.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SELECTED_REAL_KIND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Choose real kind                                   </tspan></text>
+    <rect x="16.0" y="3156.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3172.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MATHEMATICS:RANDOM]</tspan><tspan fill="#AA5500">                                                            </tspan></text>
+    <rect x="16.0" y="3176.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3192.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RANDOM_NUMBER</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Pseudo-random number                                    </tspan></text>
+    <rect x="16.0" y="3196.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3212.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RANDOM_INIT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Initializes the state of the pseudorandom number          </tspan></text>
+    <rect x="16.0" y="3216.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3232.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     generator                                                                  </tspan></text>
+    <rect x="16.0" y="3236.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3252.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RANDOM_SEED</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Initialize a pseudo-random number sequence                </tspan></text>
+    <rect x="16.0" y="3256.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3272.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MATHEMATICS:TRIGONOMETRIC]</tspan><tspan fill="#AA5500">                                                     </tspan></text>
+    <rect x="16.0" y="3276.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3292.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ACOS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arccosine (inverse cosine) function                              </tspan></text>
+    <rect x="16.0" y="3296.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3312.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ACOSH</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Inverse hyperbolic cosine function                              </tspan></text>
+    <rect x="16.0" y="3316.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3332.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ASIN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arcsine function                                                 </tspan></text>
+    <rect x="16.0" y="3336.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3352.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ASIND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arcsine function in degrees                                     </tspan></text>
+    <rect x="16.0" y="3356.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3372.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ASINH</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Inverse hyperbolic sine function                                </tspan></text>
+    <rect x="16.0" y="3376.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3392.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ASINPI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular arc sine function                                     </tspan></text>
+    <rect x="16.0" y="3396.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3412.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATAN2</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arctangent (inverse tangent) function                           </tspan></text>
+    <rect x="16.0" y="3416.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3432.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATANH</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Inverse hyperbolic tangent function                             </tspan></text>
+    <rect x="16.0" y="3436.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3452.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Cosine function                                                   </tspan></text>
+    <rect x="16.0" y="3456.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3472.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COSD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Degree cosine function                                           </tspan></text>
+    <rect x="16.0" y="3476.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3492.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COSH</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Hyperbolic cosine function                                       </tspan></text>
+    <rect x="16.0" y="3496.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3512.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COSPI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular Cosine function                                        </tspan></text>
+    <rect x="16.0" y="3516.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3532.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SIN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Sine function                                                     </tspan></text>
+    <rect x="16.0" y="3536.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3552.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SIND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Degree sine function                                             </tspan></text>
+    <rect x="16.0" y="3556.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3572.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SINH</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Hyperbolic sine function                                         </tspan></text>
+    <rect x="16.0" y="3576.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3592.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SINPI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular sine function                                          </tspan></text>
+    <rect x="16.0" y="3596.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3612.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TAN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Tangent function                                                  </tspan></text>
+    <rect x="16.0" y="3616.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3632.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TAND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Degree Tangent function                                          </tspan></text>
+    <rect x="16.0" y="3636.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3652.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TANH</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Hyperbolic tangent function                                      </tspan></text>
+    <rect x="16.0" y="3656.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3672.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TANPI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular tangent function                                       </tspan></text>
+    <rect x="16.0" y="3676.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3692.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ACOSD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arccosine (inverse cosine) function in degrees                  </tspan></text>
+    <rect x="16.0" y="3696.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3712.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ACOSPI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular Arccosine (inverse circular cosine) function          </tspan></text>
+    <rect x="16.0" y="3716.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3732.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATAN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arctangent AKA inverse tangent function                          </tspan></text>
+    <rect x="16.0" y="3736.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3752.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATAN2D</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arc tangent function in degrees (inverse tangent)              </tspan></text>
+    <rect x="16.0" y="3756.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3772.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATAN2PI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular Arc tangent (inverse tangent) function               </tspan></text>
+    <rect x="16.0" y="3776.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3792.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATAND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Arc tangent AKA inverse tangent function in degrees             </tspan></text>
+    <rect x="16.0" y="3796.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3812.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ATANPI</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Circular Arctangent AKA inverse tangent function               </tspan></text>
+    <rect x="16.0" y="3816.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3832.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MATHEMATICS]</tspan><tspan fill="#AA5500">                                                                   </tspan></text>
+    <rect x="16.0" y="3836.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3852.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BESSEL_J0</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bessel function of the first kind of order 0                </tspan></text>
+    <rect x="16.0" y="3856.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3872.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BESSEL_J1</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bessel function of the first kind of order 1                </tspan></text>
+    <rect x="16.0" y="3876.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3892.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BESSEL_JN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bessel function of the first kind                           </tspan></text>
+    <rect x="16.0" y="3896.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3912.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BESSEL_Y0</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bessel function of the second kind of order 0               </tspan></text>
+    <rect x="16.0" y="3916.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3932.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BESSEL_Y1</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bessel function of the second kind of order 1               </tspan></text>
+    <rect x="16.0" y="3936.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3952.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     BESSEL_YN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Bessel function of the second kind                          </tspan></text>
+    <rect x="16.0" y="3956.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3972.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ERF</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Error function                                                    </tspan></text>
+    <rect x="16.0" y="3976.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="3992.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ERFC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Complementary error function                                     </tspan></text>
+    <rect x="16.0" y="3996.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4012.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ERFC_SCALED</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Scaled complementary error function                       </tspan></text>
+    <rect x="16.0" y="4016.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4032.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EXP</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Base-e exponential function                                       </tspan></text>
+    <rect x="16.0" y="4036.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4052.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LOG</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Natural logarithm                                                 </tspan></text>
+    <rect x="16.0" y="4056.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4072.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LOG10</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Base 10 or common logarithm                                     </tspan></text>
+    <rect x="16.0" y="4076.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4092.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NORM2</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Euclidean vector norm                                           </tspan></text>
+    <rect x="16.0" y="4096.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4112.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SQRT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Square-root function                                             </tspan></text>
+    <rect x="16.0" y="4116.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4132.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     GAMMA</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Gamma function, which yields factorials for positive whole      </tspan></text>
+    <rect x="16.0" y="4136.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4152.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     numbers                                                                    </tspan></text>
+    <rect x="16.0" y="4156.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4172.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     HYPOT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Returns the Euclidean distance - the distance between a         </tspan></text>
+    <rect x="16.0" y="4176.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4192.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     point and the origin.                                                      </tspan></text>
+    <rect x="16.0" y="4196.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4212.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LOG_GAMMA</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Logarithm of the absolute value of the Gamma function       </tspan></text>
+    <rect x="16.0" y="4216.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4232.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MEMORY]</tspan><tspan fill="#AA5500">                                                                        </tspan></text>
+    <rect x="16.0" y="4236.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4252.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MOVE_ALLOC</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Move allocation from one object to another                 </tspan></text>
+    <rect x="16.0" y="4256.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4272.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MODEL:COMPONENTS]</tspan><tspan fill="#AA5500">                                                              </tspan></text>
+    <rect x="16.0" y="4276.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4292.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EXPONENT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Exponent of floating-point number                            </tspan></text>
+    <rect x="16.0" y="4296.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4312.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     FRACTION</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Fractional part of the model representation                  </tspan></text>
+    <rect x="16.0" y="4316.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4332.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NEAREST</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Nearest representable number                                  </tspan></text>
+    <rect x="16.0" y="4336.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4352.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SET_EXPONENT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - real value with specified exponent                       </tspan></text>
+    <rect x="16.0" y="4356.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4372.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SCALE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Scale a real value by a whole power of the radix                </tspan></text>
+    <rect x="16.0" y="4376.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4392.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MODEL:NUMERIC]</tspan><tspan fill="#AA5500">                                                                 </tspan></text>
+    <rect x="16.0" y="4396.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4412.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DIGITS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Significant digits in the numeric model                        </tspan></text>
+    <rect x="16.0" y="4416.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4432.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EPSILON</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Epsilon function                                              </tspan></text>
+    <rect x="16.0" y="4436.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4452.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     HUGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Largest number of a type and kind                                </tspan></text>
+    <rect x="16.0" y="4456.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4472.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MAXEXPONENT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Maximum exponent of a real kind                           </tspan></text>
+    <rect x="16.0" y="4476.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4492.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MINEXPONENT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Minimum exponent of a real kind                           </tspan></text>
+    <rect x="16.0" y="4496.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4512.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     PRECISION</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Decimal precision of a real kind                            </tspan></text>
+    <rect x="16.0" y="4516.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4532.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RADIX</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Base of a numeric model                                         </tspan></text>
+    <rect x="16.0" y="4536.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4552.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RANGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Decimal exponent range of a numeric kind                        </tspan></text>
+    <rect x="16.0" y="4556.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4572.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TINY</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Smallest positive number of a real kind                          </tspan></text>
+    <rect x="16.0" y="4576.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4592.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[MODEL_COMPONENTS]</tspan><tspan fill="#AA5500">                                                              </tspan></text>
+    <rect x="16.0" y="4596.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4612.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     RRSPACING</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Reciprocal of the relative spacing of a numeric type        </tspan></text>
+    <rect x="16.0" y="4616.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4632.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SPACING</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Smallest distance between two numbers of a given type         </tspan></text>
+    <rect x="16.0" y="4636.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4652.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[NUMERIC]</tspan><tspan fill="#AA5500">                                                                       </tspan></text>
+    <rect x="16.0" y="4656.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4672.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ABS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Absolute value                                                    </tspan></text>
+    <rect x="16.0" y="4676.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4692.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     AINT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Truncate toward zero to a whole number                           </tspan></text>
+    <rect x="16.0" y="4696.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4712.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ANINT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Real nearest whole number                                       </tspan></text>
+    <rect x="16.0" y="4716.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4732.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CEILING</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - returns the least integer greater than or equal to A.         </tspan></text>
+    <rect x="16.0" y="4736.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4752.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CONJG</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Complex conjugate of a complex value                            </tspan></text>
+    <rect x="16.0" y="4756.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4772.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DIM</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Positive difference of X - Y                                      </tspan></text>
+    <rect x="16.0" y="4776.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4792.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DPROD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Double precision real product                                   </tspan></text>
+    <rect x="16.0" y="4796.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4812.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MAX</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Maximum value of an argument list                                 </tspan></text>
+    <rect x="16.0" y="4816.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4832.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MIN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Minimum value of an argument list                                 </tspan></text>
+    <rect x="16.0" y="4836.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4852.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MOD</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Remainder function                                                </tspan></text>
+    <rect x="16.0" y="4856.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4872.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     MODULO</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Modulo function                                                </tspan></text>
+    <rect x="16.0" y="4876.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4892.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SIGN</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Sign copying function                                            </tspan></text>
+    <rect x="16.0" y="4896.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4912.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     FLOOR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Function to return largest integral value not greater than      </tspan></text>
+    <rect x="16.0" y="4916.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4932.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     argument                                                                   </tspan></text>
+    <rect x="16.0" y="4936.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4952.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[STATE:INQUIRY]</tspan><tspan fill="#AA5500">                                                                 </tspan></text>
+    <rect x="16.0" y="4956.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4972.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IS_IOSTAT_END</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Test for end-of-file value                              </tspan></text>
+    <rect x="16.0" y="4976.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="4992.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     IS_IOSTAT_EOR</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Test for end-of-record value                            </tspan></text>
+    <rect x="16.0" y="4996.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5012.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SAME_TYPE_AS</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Query dynamic types for equality                         </tspan></text>
+    <rect x="16.0" y="5016.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5032.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     ASSOCIATED</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Association status of a pointer or pointer/target pair     </tspan></text>
+    <rect x="16.0" y="5036.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5052.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EXTENDS_TYPE_OF</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determine if the dynamic type of A is an              </tspan></text>
+    <rect x="16.0" y="5056.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5072.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     extension of the dynamic type of MOLD.                                     </tspan></text>
+    <rect x="16.0" y="5076.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5092.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     PRESENT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Determine whether an optional dummy argument is specified     </tspan></text>
+    <rect x="16.0" y="5096.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5112.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[SYSTEM:COMMAND LINE]</tspan><tspan fill="#AA5500">                                                           </tspan></text>
+    <rect x="16.0" y="5116.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5132.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     GET_COMMAND_ARGUMENT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Get command line arguments                       </tspan></text>
+    <rect x="16.0" y="5136.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5152.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     COMMAND_ARGUMENT_COUNT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Get number of command line arguments           </tspan></text>
+    <rect x="16.0" y="5156.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5172.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     GET_COMMAND</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Get the entire command line invocation                    </tspan></text>
+    <rect x="16.0" y="5176.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5192.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[SYSTEM:ENVIRONMENT]</tspan><tspan fill="#AA5500">                                                            </tspan></text>
+    <rect x="16.0" y="5196.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5212.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     GET_ENVIRONMENT_VARIABLE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Retrieve the value of an environment         </tspan></text>
+    <rect x="16.0" y="5216.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5232.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     variable                                                                   </tspan></text>
+    <rect x="16.0" y="5236.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5252.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[SYSTEM:PROCESSES]</tspan><tspan fill="#AA5500">                                                              </tspan></text>
+    <rect x="16.0" y="5256.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5272.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     EXECUTE_COMMAND_LINE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Execute a shell command                          </tspan></text>
+    <rect x="16.0" y="5276.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5292.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[SYSTEM:TIME]</tspan><tspan fill="#AA5500">                                                                   </tspan></text>
+    <rect x="16.0" y="5296.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5312.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CPU_TIME</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Return CPU processor time used in seconds                    </tspan></text>
+    <rect x="16.0" y="5316.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5332.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DATE_AND_TIME</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Gets current date and time                              </tspan></text>
+    <rect x="16.0" y="5336.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5352.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     SYSTEM_CLOCK</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Query system clock                                       </tspan></text>
+    <rect x="16.0" y="5356.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5372.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[TRANSFORMATIONAL]</tspan><tspan fill="#AA5500">                                                              </tspan></text>
+    <rect x="16.0" y="5376.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5392.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NULL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Function that returns a disassociated pointer                    </tspan></text>
+    <rect x="16.0" y="5396.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5412.0" xml:space="preserve"><tspan fill="#FFFF55" font-weight="bold">[TYPE:CONVERSION]</tspan><tspan fill="#AA5500">                                                               </tspan></text>
+    <rect x="16.0" y="5416.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5432.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     AIMAG</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Imaginary part of complex number                                </tspan></text>
+    <rect x="16.0" y="5436.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5452.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     CMPLX</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Conversion to a complex type                                    </tspan></text>
+    <rect x="16.0" y="5456.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5472.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     DBLE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Conversion to double precision real                              </tspan></text>
+    <rect x="16.0" y="5476.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5492.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     INT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Truncate towards zero and convert to integer                      </tspan></text>
+    <rect x="16.0" y="5496.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5512.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     LOGICAL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Conversion between kinds of logical values                    </tspan></text>
+    <rect x="16.0" y="5516.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5532.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     NINT</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Nearest whole number                                             </tspan></text>
+    <rect x="16.0" y="5536.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5552.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     REAL</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Convert to real type                                             </tspan></text>
+    <rect x="16.0" y="5556.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5572.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     TRANSFER</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Transfer data as bit patterns using mold                     </tspan></text>
+    <rect x="16.0" y="5576.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5592.0" xml:space="preserve"><tspan fill="#55FFFF" font-weight="bold">     OUT_OF_RANGE</tspan><tspan fill="#FFFFFF" font-weight="bold">(3) - Whether a numeric value can be converted safely to       </tspan></text>
+    <rect x="16.0" y="5596.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5612.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">     another type                                                               </tspan></text>
+    <rect x="16.0" y="5616.0" width="672.0" height="20.0" fill="#000000"
+/>
+    <text x="16.0" y="5632.0" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="bold">                                                                                </tspan></text>
+ </g>
+</svg>

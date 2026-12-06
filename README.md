@@ -2,7 +2,7 @@ This is the abridged version of the M_intrinsics repository for those just
 interested in getting the fpm-man(1) program running to allow for displaying 
 information on Fortran intrinsics.
 
-![Table of Contents](./docs/images/tan.svg)
+![tan(3) description](./docs/images/tan.svg)
 
 + If you want man-pages and HTML descriptions see the full project at
 [M_intrinsics](https://github.com/urbanjost/M_intrinsics)
